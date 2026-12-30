@@ -1,0 +1,20 @@
+# Python / venv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editor / OS
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Large datasets / backups / local runtime state
+data_raw/
+csi_dataset.csv
+*.bak
+*.log
+
+# Node / React (agar csi-dashboard mein node_modules ho)
+csi-dashboard/node_modules/
+csi-dashboard/dist/

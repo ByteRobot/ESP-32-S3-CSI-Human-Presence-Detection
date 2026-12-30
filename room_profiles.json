@@ -1,0 +1,24 @@
+{
+  "active_room": "Room 1",
+  "sensitivity": "medium",
+  "rooms": {
+    "Room 1": {
+      "rssi_mean": 0.0,
+      "rssi_std": 0.0,
+      "amp_mean": 4.459,
+      "amp_std": 0.943,
+      "samples": 57,
+      "mode": "baseline",
+      "calibrated_at": "2026-12-30T07:34:38.127718+00:00"
+    },
+    "Drawing Room": {
+      "rssi_mean": 0.0,
+      "rssi_std": 0.0,
+      "amp_mean": 7.191,
+      "amp_std": 2.165,
+      "samples": 3256,
+      "mode": "baseline",
+      "calibrated_at": "2026-12-29T11:02:40.274431+00:00"
+    }
+  }
+}

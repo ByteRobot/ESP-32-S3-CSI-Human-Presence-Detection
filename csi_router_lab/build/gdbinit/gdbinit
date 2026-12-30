@@ -1,0 +1,2 @@
+source D:/esp_csi_lab/csi_router_lab/build/gdbinit/symbols
+source D:/esp_csi_lab/csi_router_lab/build/gdbinit/connect
